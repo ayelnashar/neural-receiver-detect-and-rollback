@@ -1,0 +1,45 @@
+==== Session 5B: Latency benchmark — 22-May-2026 18:13:06 ====
+
+[1/4] Loading R3 and setup
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+
+[2/4] Pre-generating slot data
+  Slot data ready: 4056 PUSCH REs, Qm=4, trBlk=10504 bits
+
+[3/4] Running latency benchmark (100 reps per measurement)
+
+[4/4] Latency results (CDL-C, 16-QAM, 26 PRB, SIMO 1x2, SNR=8 dB)
+  Per-slot latency over 100 reps (warmup 10 discarded)
+
+  Component                                  mean (ms)    std (ms)  median (ms)
+  ---------------------------------------------------------------------------
+  R0: Perfect-CSI MMSE                          2.8400      0.9210      2.5477
+  R1: Practical-CSI MMSE                        3.6855      0.6867      3.5086
+  R3: DeepRx_2M forward                        72.1046      2.7111     71.6439
+  R5: detector+rollback marginal                0.1512      0.1347      0.0889
+  LDPC decode (shared)                          9.1226      0.9119      9.1120
+
+  TOTAL per-slot latency (receiver + LDPC decode):
+  --------------------------------------------------
+  R0 (perfect-CSI MMSE)                        11.9625 ms
+  R1 (practical MMSE)                          12.8080 ms
+  R3 (DeepRx_2M)                               81.2271 ms
+  R5 (detect+rollback)                         85.0638 ms  (= R1 + R3 + det)
+
+  R5 overhead vs R3 alone     : +3.8367 ms (= R1 + detector)
+  R5 detector marginal cost   : 0.1512 ms (0.18% of slot)
+
+  Saved: ~/Documents/MATLAB/paper3_session5/session5b_latency.mat
+
+==== Session 5B complete — 22-May-2026 18:13:16 ====

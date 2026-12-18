@@ -1,0 +1,242 @@
+==== Session 4: R0/R1/R3/R5 16-scenario benchmark — 22-May-2026 12:19:39 ====
+
+[1/4] Loading frozen R3
+  R3: DeepRx_2M (frozen, 1.23M params)
+
+[2/4] Detector configuration
+  Detector: R5 = R3 if disagreement(R1,R3) ≤ 5%, else R5 = R1
+
+[3/4] Building scenario list (16, dropping 64-QAM)
+  Total: 16 scenarios
+
+[4/4] Running benchmark (each scenario: R0/R1/R3 + R5 detector)
+  Expected wall-clock: ~64 min
+
+========== Scenario 1/16: CDL-C 300ns 5Hz 16QAM AddPos1 ==========
+  Pass A (practical CSI for R1, R3)...
+
+________________________________________
+
+Simulating DeepRx and 5G receivers
+________________________________________
+
+
+Simulating DeepRx and conventional receivers for 11 SNR points...
+- Test data generation : Serial execution
+- Inference environment: CPU 
+
+(  9.09%) SNRIn:  -2.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 18.18%) SNRIn:  +0.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 27.27%) SNRIn:  +2.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 36.36%) SNRIn:  +4.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 45.45%) SNRIn:  +6.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 54.55%) SNRIn:  +8.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 63.64%) SNRIn: +10.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 72.73%) SNRIn: +12.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 81.82%) SNRIn: +14.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 90.91%) SNRIn: +16.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+(100.00%) SNRIn: +18.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+  Pass B (perfect CSI for R0)...
+
+________________________________________
+
+Simulating DeepRx and 5G receivers
+________________________________________
+
+
+Simulating DeepRx and conventional receivers for 11 SNR points...
+- Test data generation : Serial execution
+- Inference environment: CPU 
+
+(  9.09%) SNRIn:  -2.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 18.18%) SNRIn:  +0.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 27.27%) SNRIn:  +2.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 36.36%) SNRIn:  +4.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 45.45%) SNRIn:  +6.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 54.55%) SNRIn:  +8.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 63.64%) SNRIn: +10.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 72.73%) SNRIn: +12.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 81.82%) SNRIn: +14.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+( 90.91%) SNRIn: +16.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+(100.00%) SNRIn: +18.00 dB  |  Channel: CDL-C  |  Delay Spread: 3.00e-07  |  Max Doppler shift: 5.00   | DMRS Add. Pos. / Config. Type: 1 / 1 
+  Pass C (R5 detector+rollback)...
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR  -2.0 dB: BLER_R5=0.0000  BER_R5=0.0000  rollback=100.0%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR  +0.0 dB: BLER_R5=0.0000  BER_R5=0.0000  rollback=100.0%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR  +2.0 dB: BLER_R5=0.0650  BER_R5=0.0024  rollback=93.5%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR  +4.0 dB: BLER_R5=0.2050  BER_R5=0.0071  rollback=79.5%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR  +6.0 dB: BLER_R5=0.4050  BER_R5=0.0098  rollback=59.5%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR  +8.0 dB: BLER_R5=0.6750  BER_R5=0.0145  rollback=32.5%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR +10.0 dB: BLER_R5=0.8350  BER_R5=0.0114  rollback=16.0%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR +12.0 dB: BLER_R5=0.8700  BER_R5=0.0086  rollback=6.0%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR +14.0 dB: BLER_R5=0.8050  BER_R5=0.0052  rollback=1.0%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR +16.0 dB: BLER_R5=0.7150  BER_R5=0.0026  rollback=0.5%
+
+________________________________________
+
+Simulation summary
+________________________________________
+
+- Input (X) size:                   [ 312   14   10 ]
+- Output (L) size:                  [ 312   14    4 ]
+
+- Number of subcarriers (F):        312  
+- Number of symbols (S):            14   
+- Number of receive antennas (Nrx): 2    
+    SNR +18.0 dB: BLER_R5=0.4950  BER_R5=0.0010  rollback=0.0%
+  Saved. Elapsed total: 8.5 min
+
+========== Scenario 2/16: Channel CDL-B ==========
+  Pass A (practical CSI for R1, R3)...
+
+________________________________________
+
+Simulating DeepRx and 5G receivers
+________________________________________
+
+
+Simulating DeepRx and conventional receivers for 11 SNR points...
+- Test data generation : Serial execution
+- Inference environment: CPU 
+
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('ldpcDecode', '/Applications/MATLAB_R2025b.app/toolbox/comm/comm/ldpcDecode.m', 156)" style="font-weight:bold">ldpcDecode</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/comm/comm/ldpcDecode.m',156,0)">line 156</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('nrLDPCDecode', '/Applications/MATLAB_R2025b.app/toolbox/5g/5g/nrLDPCDecode.m', 144)" style="font-weight:bold">nrLDPCDecode</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/5g/5g/nrLDPCDecode.m',144,0)">line 144</a>)
+        [out,actNumIter] = ldpcDecode(in,cfg,maxNumIter,'OutputFormat',params.OutputFormat,'DecisionType',params.DecisionType,'Termination',params.Termination,'MinSumScalingFactor',alphaBeta,'MinSumOffset',alphaBeta);
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('nr5g.internal.TransportChannelDecoder/decodeTransportBlock', '/Applications/MATLAB_R2025b.app/toolbox/5g/5g/+nr5g/+internal/TransportChannelDecoder.m', 615)" style="font-weight:bold">nr5g.internal.TransportChannelDecoder/decodeTransportBlock</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/5g/5g/+nr5g/+internal/TransportChannelDecoder.m',615,0)">line 615</a>)
+            decoded = nrLDPCDecode(combined,info.BGN, ...
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('nr5g.internal.TransportChannelDecoder/stepImpl', '/Applications/MATLAB_R2025b.app/toolbox/5g/5g/+nr5g/+internal/TransportChannelDecoder.m', 433)" style="font-weight:bold">nr5g.internal.TransportChannelDecoder/stepImpl</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/5g/5g/+nr5g/+internal/TransportChannelDecoder.m',433,0)">line 433</a>)
+                    [rxBitsTmp,blkCRCErr,cbgCRCErrTemp] = decodeTransportBlock(obj,rxSoftBits1, ...
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('hGetFeaturesAndLabels', '~/Documents/MATLAB/Examples/R2025b/pre6g/AINativeFullyConvolutionalReceiverExample/hGetFeaturesAndLabels.m', 428)" style="font-weight:bold">hGetFeaturesAndLabels</a> (<a href="matlab: opentoline('~/Documents/MATLAB/Examples/R2025b/pre6g/AINativeFullyConvolutionalReceiverExample/hGetFeaturesAndLabels.m',428,0)">line 428</a>)
+            [decbits, blkerr] = decodeULSCHLocal(ulschLLRs, pusch.Modulation, pusch.NumLayers, harqEntity.RedundancyVersion, harqEntity.HARQProcessID);
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('hEvaluateLinkPerformance', '~/Documents/MATLAB/Examples/R2025b/pre6g/AINativeFullyConvolutionalReceiverExample/hEvaluateLinkPerformance.m', 113)" style="font-weight:bold">hEvaluateLinkPerformance</a> (<a href="matlab: opentoline('~/Documents/MATLAB/Examples/R2025b/pre6g/AINativeFullyConvolutionalReceiverExample/hEvaluateLinkPerformance.m',113,0)">line 113</a>)
+            resultsRX(i) = hGetFeaturesAndLabels(simParameters, randParameters, Iteration=simParameters.NTrainSamples + i);
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('session4_Ro_R1_R3_R5_benchmark', '~/Library/Mobile Documents/com~apple~CloudDocs/6G/Paper 3/matlab/session4_Ro_R1_R3_R5_benchmark.m', 105)" style="font-weight:bold">session4_Ro_R1_R3_R5_benchmark</a> (<a href="matlab: opentoline('~/Library/Mobile Documents/com~apple~CloudDocs/6G/Paper 3/matlab/session4_Ro_R1_R3_R5_benchmark.m',105,0)">line 105</a>)
+        [rxA, aiA] = hEvaluateLinkPerformance(sp, netR3);
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

@@ -1,0 +1,143 @@
+=== whos ~/paper3_mac_check/originals/Documents/MATLAB/paper3_session4/session4_results.mat
+  Name            Size            Bytes  Class     Attributes
+
+  allResults      1x1             40948  struct              
+  detThresh       1x1                 8  double              
+  scen            1x16             7077  struct              
+  snrList         1x11               88  double              
+  sp0             1x1              3143  struct              
+
+                   TrainNow: 0
+                UseParallel: 0
+              NTrainSamples: 0
+           CarrierFrequency: 3.5000e+09
+          SubcarrierSpacing: 15
+                  NSizeGrid: 26
+                    NCellID: 1
+               ChannelModel: "CDL-C"
+                DelaySpread: 3.0000e-07
+        MaximumDopplerShift: 5
+                  NumTxAnts: 1
+                  NumRxAnts: 2
+             ModulationType: "16QAM"
+                   CodeRate: 0.6426
+     DMRSAdditionalPosition: 1
+      DMRSConfigurationType: 1
+                    NFrames: 20
+           NumHARQProcesses: 1
+    PerfectChannelEstimator: 0
+
+detThresh = 0.05
+snrList = [-2 0 2 4 6 8 10 12 14 16 18]
+
+scenario   Rollback per SNR (%), -2:2:18
+baseline    100.0 100.0  75.0  19.5   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+chan_CDLB   100.0 100.0  96.0  36.5  17.0   1.0   0.0   0.0   0.0   0.0   0.0
+chan_CDLD   100.0  99.0  59.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+chan_TDLB   100.0 100.0 100.0  74.0  35.5   6.5   0.0   0.0   0.0   0.0   0.0
+chan_TDLC   100.0 100.0 100.0  74.5  37.0  11.5   0.0   0.0   0.0   0.0   0.0
+chan_TDLD   100.0 100.0  90.0  70.5  21.0   0.0   0.0   0.0   0.0   0.0   0.0
+chan_TDLE   100.0 100.0 100.0  77.5   1.0   0.0   0.0   0.0   0.0   0.0   0.0
+dop_50      100.0  93.0  55.0  28.0   9.0   1.0   0.0   0.0   0.0   0.0   0.0
+dop_200     100.0  94.0  69.5  33.5  12.0   3.5   1.0   0.0   0.0   0.0   0.0
+dop_500     100.0 100.0  99.5  92.5  78.5  59.0  43.0  32.0  22.5  20.0  18.0
+mod_QPSK     22.5   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+dmrs_0      100.0 100.0  99.0  57.5   6.5   0.0   0.0   0.0   0.0   0.0   0.0
+dmrs_2      100.0 100.0 100.0 100.0 100.0 100.0  98.0  89.5  87.0  84.0  83.5
+ds_30ns     100.0  95.5  57.5  43.0  34.0  23.0  16.5   7.5   0.0   0.0   0.0
+ds_100ns    100.0  97.0  59.5  46.5  33.5  20.5   5.5   0.0   0.0   0.0   0.0
+ds_1000ns   100.0 100.0  87.5   1.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+
+scenario     paper     log mean_snr_ mean_snr_ mean_snr_ median_al mean_excl mean_wher mean_wher mean_wher mean_wher blerweigh
+baseline       5.7    26.8      19.4      10.5       2.4       0.0      10.5       2.4      58.9       2.4       2.4       0.6
+chan_CDLB     16.6    31.9      25.1      16.7       6.8       1.0      16.7       0.0      50.1       0.0       0.0       0.0
+chan_CDLD     14.7    23.5      15.8       6.6       0.0       0.0      15.8       0.0      64.5       0.0       0.0       0.0
+chan_TDLB     23.1    37.8      31.6      24.0      14.5       6.5      14.5       0.0      59.4       0.0       0.0       0.0
+chan_TDLC     23.9    38.5      32.3      24.8      15.4      11.5      15.4       1.9      60.4       1.9       1.9       0.7
+chan_TDLD     19.7    34.7      28.1      20.2      11.4       0.0      20.2       3.0      63.6       3.0       3.0       0.5
+chan_TDLE     16.6    34.4      27.8      19.8       9.8       0.0       9.8       0.0      63.1       0.0       0.0       0.0
+dop_50        10.4    26.0      18.6      10.3       4.8       1.0      18.6       4.8      40.9       4.8       4.8       0.3
+dop_200       13.5    28.5      21.3      13.3       6.2       3.5      21.3       6.2      39.2       6.2       6.2       0.2
+dop_500       60.5    60.5      56.5      51.7      45.7      59.0      51.7      32.4      60.5      39.0      32.4      21.1
+mod_QPSK       2.0     2.0       0.0       0.0       0.0       0.0       2.0       2.0       7.5       2.0       2.0       0.5
+dmrs_0        18.0    33.0      26.3      18.1       8.0       0.0      18.1       8.0      72.6       8.0       8.0       1.8
+dmrs_2        94.7    94.7      94.2      93.6      92.8     100.0      88.4      92.8     100.0       NaN      92.8      91.4
+ds_30ns       19.6    34.3      27.7      20.2      15.5      23.0      27.7      20.2      47.1      20.2      20.2      11.4
+ds_100ns      18.7    33.0      26.2      18.4      13.2      20.5      26.2      18.4      51.8      18.4      18.4       8.9
+ds_1000ns     10.4    26.2      18.9       9.8       0.1       0.0       9.8       0.0      72.1       0.0       0.1       0.0
+
+max |candidate - paper| per definition:
+  mean_all            21.07   (rows matching within 0.05: 3/16)
+  mean_snr_ge0        13.75   (rows matching within 0.05: 0/16)
+  mean_snr_ge2         8.83   (rows matching within 0.05: 0/16)
+  mean_snr_ge4        14.81   (rows matching within 0.05: 0/16)
+  median_all          19.70   (rows matching within 0.05: 0/16)
+  mean_excl100         8.83   (rows matching within 0.05: 1/16)
+  mean_where_R5lt1    28.08   (rows matching within 0.05: 1/16)
+  mean_where_R5gt0    61.73   (rows matching within 0.05: 1/16)
+  mean_where_R3lt1    23.10   (rows matching within 0.05: 1/16)
+  mean_where_R1lt1    28.08   (rows matching within 0.05: 1/16)
+  blerweighted        39.41   (rows matching within 0.05: 0/16)
+
+paper/log ratio: 0.213 0.521 0.627 0.611 0.622 0.568 0.482 0.400 0.474 1.001 0.978 0.545 1.000 0.572 0.567 0.397 
+log - paper     : 21.1 15.3 8.8 14.7 14.6 15.0 17.8 15.6 15.0 -0.0 0.0 15.0 0.0 14.7 14.3 15.8 
+
+=== whos ~/paper3_mac_check/originals/Documents/MATLAB/paper3_session5/session5a_targeted_results.mat
+  Name            Size            Bytes  Class     Attributes
+
+  allResults      1x1             23291  struct              
+  scen            1x3              1471  struct              
+  snrList         1x11               88  double              
+  tauList         1x5                40  double              
+
+
+=== whos ~/paper3_mac_check/originals/Documents/MATLAB/paper3_session6/session6_results.mat
+  Name            Size            Bytes  Class     Attributes
+
+  allResults      1x1              5757  struct              
+  scen            1x3              1457  struct              
+  snrList         1x11               88  double              
+
+
+=== whos ~/paper3_mac_check/originals/Documents/MATLAB/paper3_session7/session7_results.mat
+  Name            Size            Bytes  Class     Attributes
+
+  allResults      1x1              6378  struct              
+  scen            1x3              1421  struct              
+  snrList         1x11               88  double              
+
+
+=== whos ~/paper3_mac_check/originals/Documents/MATLAB/paper3_session1b/session1b_results.mat
+  Name            Size            Bytes  Class     Attributes
+
+  allResults      1x17            38171  struct              
+  baseParams      1x1              3215  struct              
+  scen            1x17            13321  struct              
+
+    {'allResults'}
+    {'scen'      }
+    {'snrList'   }
+    {'tauList'   }
+
+baseline fields: desc, snr, tau, tau1, tau5, tau10, tau20, tau50
+   tau1 Rollback(%): 100.0100.0100.0100.0100.0 78.5 40.0 19.5  3.5  0.0  0.0  mean=58.3
+   tau5 Rollback(%): 100.0100.0 75.5 16.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  mean=26.5
+   tau10 Rollback(%):  50.0  1.5  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  mean=4.7
+   tau20 Rollback(%):   0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  mean=0.0
+   tau50 Rollback(%):   0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  mean=0.0
+dop_500 fields: desc, snr, tau, tau1, tau5, tau10, tau20, tau50
+   tau1 Rollback(%): 100.0100.0100.0100.0100.0100.0 98.5 96.0 93.5 92.0 89.0  mean=97.2
+   tau5 Rollback(%): 100.0100.0100.0 90.5 80.5 61.0 44.5 30.5 22.5 21.5 18.0  mean=60.8
+   tau10 Rollback(%):  99.5 89.0 61.5 37.0 15.0  5.5  3.5  2.0  2.5  1.5  1.5  mean=29.0
+   tau20 Rollback(%):  67.0 52.0 34.5 15.5  5.0  1.0  0.0  0.0  0.0  0.0  0.0  mean=15.9
+   tau50 Rollback(%):   0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  mean=0.0
+dmrs_2 fields: desc, snr, tau, tau1, tau5, tau10, tau20, tau50
+   tau1 Rollback(%): 100.0100.0100.0100.0100.0100.0100.0100.0100.0100.0100.0  mean=100.0
+   tau5 Rollback(%): 100.0100.0100.0100.0100.0100.0 97.0 89.0 87.0 85.0 82.5  mean=94.6
+   tau10 Rollback(%): 100.0100.0 95.5 82.0 69.5 59.5 53.5 52.5 49.5 38.0 36.0  mean=66.9
+   tau20 Rollback(%):   8.0  2.0  0.5  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  mean=1.0
+   tau50 Rollback(%):   0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  mean=0.0
+    {'allResults'}
+    {'baseParams'}
+    {'scen'      }
+

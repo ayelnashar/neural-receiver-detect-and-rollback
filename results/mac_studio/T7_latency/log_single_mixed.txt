@@ -1,0 +1,67 @@
+[Warning: Initializing Java preferences failed in matlabrc.
+This indicates a potentially serious problem in your MATLAB setup, which should
+be resolved as soon as possible.  Error detected was:
+MATLAB:UndefinedFunction
+Unrecognized function or variable 'initdesktoputils'.] 
+disagreement d = 0.0081, LLR length 14976
+R1_CPU               true 
+R3_GPU               true 
+det_R5               true 
+det_R5c              true 
+LDPC_CPU             true 
+R3only               true 
+R5_serial            true 
+R5c_serial           true 
+R5_async             true 
+R5c_async            true 
+dec2_serial          true 
+CRC_serial           true 
+CRC_async_serialdec  true 
+LDPC_CPU             CRC err=0, bits correct=1
+R3only               CRC err=0, bits correct=1
+R5_serial            CRC err=0, bits correct=1
+R5c_serial           CRC err=0, bits correct=1
+R5_async             CRC err=0, bits correct=1
+R5c_async            CRC err=0, bits correct=1
+dec2_serial          CRC err=0, bits correct=1
+CRC_serial           CRC err=0, bits correct=1
+CRC_async_serialdec  CRC err=0, bits correct=1
+First-run order: CRC_serial, R3only, CRC_async_serialdec, R5_serial, R1_CPU, LDPC_CPU, det_R5c, dec2_serial, R5_async, det_R5, R5c_serial, R3_GPU, R5c_async
+             item                mean       median       std         p95        min         max       ran 
+    _______________________    ________    ________    ________    _______    ________    _______    _____
+
+    {'R1_CPU'             }      4.5865       4.495     0.60475     5.2608      3.8016     8.2045    true 
+    {'R3_GPU'             }       87.21      79.559      50.758     102.37      73.318     579.42    true 
+    {'det_R5'             }    0.063609    0.049625    0.047557    0.12208    0.033292    0.44238    true 
+    {'det_R5c'            }     0.41553     0.38696     0.17722    0.58985     0.32388     2.0606    true 
+    {'LDPC_CPU'           }      8.2911      8.1319      1.6747     9.8513      5.7678     19.201    true 
+    {'R3only'             }      89.895      87.903      8.8869     107.32       75.97     135.73    true 
+    {'R5_serial'          }      95.112      93.523      8.0937     117.19      84.904     131.05    true 
+    {'R5c_serial'         }      95.269      91.939      10.886     113.49      84.738     153.98    true 
+    {'R5_async'           }      95.748      93.079      11.215     124.74      82.823     156.55    true 
+    {'R5c_async'          }      96.101      93.205      10.763     123.48      83.297     144.54    true 
+    {'dec2_serial'        }      17.084      15.925      4.9571     23.682      11.353      46.15    true 
+    {'CRC_serial'         }      101.98      100.73      7.6978     116.03       87.15     153.92    true 
+    {'CRC_async_serialdec'}      103.56       100.4       12.42     131.25      86.585     163.35    true 
+
+    median_R3_launch_return    median_R1_during    median_R3_wait_gather
+    _______________________    ________________    _____________________
+
+            79.051                  4.8374                1.0167        
+
+           gpu: 'none'
+        driver: 'none'
+        matlab: '25.2.0.3123386 (R2025b) Update 3'
+       threads: 32
+     bgWorkers: 32
+         nReps: 100
+        warmup: 10
+      slotSeed: 42
+     orderSeed: 43
+         order: 'mixed'
+    blockOrder: 'CRC_serial,R3only,CRC_async_serialdec,R5_serial,R1_CPU,LDPC_CPU,det_R5c,dec2_serial,R5_async,det_R5,R5c_serial,R3_GPU,R5c_async'
+          date: '18-Dec-2026 18:41:18'
+
+real 110.37
+user 1035.33
+sys 1124.59

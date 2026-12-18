@@ -1,0 +1,18 @@
+Default PUSCH DMRS after hGetAdditionalSystemParameters: AddPos=0 ConfigType=1 Length=1 CDMgroupsNoData=2
+TargetCodeRate=0.642578 (=658/1024)  XOverhead=0  NumLayers=1  PRBs=26  NTxAnts=1 NRxAnts=2
+
+Mod    AddPos NREPerPRB  Gd(REs)     Qm        G      TBS
+16QAM  0           156     4056      4    16224    10504
+16QAM  1           144     3744      4    14976     9480
+16QAM  2           132     3432      4    13728     8712
+QPSK   1           144     3744      2     7488     4736
+
+session5b_latency_benchmark.m path (PUSCH from helper, AddPos not applied): AddPos=0 Gd=4056 G=16224 TBS=10504
+nrPUSCHConfig default DMRSAdditionalPosition = 0
+
+DeepRx_2M.mat contents:
+  Name          Size              Bytes  Class        Attributes
+
+  net           1x1             5496172  dlnetwork              
+  netParam      1x1                1422  struct                 
+

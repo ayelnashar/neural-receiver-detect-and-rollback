@@ -1,0 +1,278 @@
+==== Session 4: R1/R3/R5 16-scenario benchmark — 22-May-2026 16:36:20 ====
+Scenarios: 16, SNRs per scenario: 11 (200 slots/SNR)
+
+
+========== 1/16: CDL-C 300ns 5Hz 16QAM AddPos1 ==========
+  SNR  -2.0  R1=1.0000  R3=1.0000  R5=1.0000  rollback=100.0%
+  SNR  +0.0  R1=1.0000  R3=1.0000  R5=1.0000  rollback=100.0%
+  SNR  +2.0  R1=1.0000  R3=1.0000  R5=1.0000  rollback=75.0%
+  SNR  +4.0  R1=0.7300  R3=0.7850  R5=0.7850  rollback=19.5%
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('ldpcDecode', '/Applications/MATLAB_R2025b.app/toolbox/comm/comm/ldpcDecode.m', 156)" style="font-weight:bold">ldpcDecode</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/comm/comm/ldpcDecode.m',156,0)">line 156</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('nrLDPCDecode', '/Applications/MATLAB_R2025b.app/toolbox/5g/5g/nrLDPCDecode.m', 144)" style="font-weight:bold">nrLDPCDecode</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/5g/5g/nrLDPCDecode.m',144,0)">line 144</a>)
+        [out,actNumIter] = ldpcDecode(in,cfg,maxNumIter,'OutputFormat',params.OutputFormat,'DecisionType',params.DecisionType,'Termination',params.Termination,'MinSumScalingFactor',alphaBeta,'MinSumOffset',alphaBeta);
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('nr5g.internal.TransportChannelDecoder/decodeTransportBlock', '/Applications/MATLAB_R2025b.app/toolbox/5g/5g/+nr5g/+internal/TransportChannelDecoder.m', 615)" style="font-weight:bold">nr5g.internal.TransportChannelDecoder/decodeTransportBlock</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/5g/5g/+nr5g/+internal/TransportChannelDecoder.m',615,0)">line 615</a>)
+            decoded = nrLDPCDecode(combined,info.BGN, ...
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('nr5g.internal.TransportChannelDecoder/stepImpl', '/Applications/MATLAB_R2025b.app/toolbox/5g/5g/+nr5g/+internal/TransportChannelDecoder.m', 433)" style="font-weight:bold">nr5g.internal.TransportChannelDecoder/stepImpl</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/5g/5g/+nr5g/+internal/TransportChannelDecoder.m',433,0)">line 433</a>)
+                    [rxBitsTmp,blkCRCErr,cbgCRCErrTemp] = decodeTransportBlock(obj,rxSoftBits1, ...
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('hGetFeaturesAndLabels_R5v2', '~/Documents/MATLAB/hGetFeaturesAndLabels_R5v2.m', 184)" style="font-weight:bold">hGetFeaturesAndLabels_R5v2</a> (<a href="matlab: opentoline('~/Documents/MATLAB/hGetFeaturesAndLabels_R5v2.m',184,0)">line 184</a>)
+        [dec1, blk1] = decR1(ulschLLRs_R1, pusch.Modulation, pusch.NumLayers, ...
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('session4_full_benchmark', '~/Documents/MATLAB/session4_full_benchmark.m', 92)" style="font-weight:bold">session4_full_benchmark</a> (<a href="matlab: opentoline('~/Documents/MATLAB/session4_full_benchmark.m',92,0)">line 92</a>)
+            r = hGetFeaturesAndLabels_R5v2(sp_local, rp, ...
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+session4_full_benchmark
+==== Session 4: R0/R1/R3/R5 16-scenario benchmark — 22-May-2026 16:41:00 ====
+Scenarios: 16, SNRs: 11, slots/SNR: 200
+
+
+========== 1/16: CDL-C 300ns 5Hz 16QAM AddPos1 ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=75.0%
+  SNR  +4.0  R0=0.7150  R1=0.7300  R3=0.7850  R5=0.7850  rb=19.5%
+  SNR  +6.0  R0=0.3950  R1=0.4250  R3=0.4450  R5=0.4450  rb=0.0%
+  SNR  +8.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +10.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 5.4 min
+
+========== 2/16: Channel CDL-B ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=96.0%
+  SNR  +4.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=36.5%
+  SNR  +6.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=17.0%
+  SNR  +8.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=1.0%
+  SNR +10.0  R0=0.0000  R1=1.0000  R3=0.9950  R5=0.9950  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 11.2 min
+
+========== 3/16: Channel CDL-D ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=99.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=59.0%
+  SNR  +4.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=0.0%
+  SNR  +6.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR  +8.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +10.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 16.4 min
+
+========== 4/16: Channel TDL-B ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +4.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=74.0%
+  SNR  +6.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=35.5%
+  SNR  +8.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=6.5%
+  SNR +10.0  R0=0.9250  R1=0.9350  R3=0.9300  R5=0.9300  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 22.4 min
+
+========== 5/16: Channel TDL-C ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +4.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=74.5%
+  SNR  +6.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=37.0%
+  SNR  +8.0  R0=0.7250  R1=0.7450  R3=0.7350  R5=0.7350  rb=11.5%
+  SNR +10.0  R0=0.6500  R1=0.6650  R3=0.6450  R5=0.6450  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 28.3 min
+
+========== 6/16: Channel TDL-D ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=90.0%
+  SNR  +4.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=70.5%
+  SNR  +6.0  R0=0.8550  R1=0.9300  R3=0.8750  R5=0.8750  rb=21.0%
+  SNR  +8.0  R0=0.6050  R1=0.7200  R3=0.6750  R5=0.6750  rb=0.0%
+  SNR +10.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 33.9 min
+
+========== 7/16: Channel TDL-E ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +4.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=77.5%
+  SNR  +6.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=1.0%
+  SNR  +8.0  R0=0.0000  R1=0.9300  R3=0.5150  R5=0.5150  rb=0.0%
+  SNR +10.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 39.5 min
+
+========== 8/16: Doppler 50 Hz ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=93.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=55.0%
+  SNR  +4.0  R0=0.9700  R1=0.9750  R3=0.9800  R5=0.9800  rb=28.0%
+  SNR  +6.0  R0=0.9400  R1=0.9400  R3=0.9400  R5=0.9400  rb=9.0%
+  SNR  +8.0  R0=0.5700  R1=0.5700  R3=0.5700  R5=0.5700  rb=1.0%
+  SNR +10.0  R0=0.5150  R1=0.5200  R3=0.5150  R5=0.5150  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 45.0 min
+
+========== 9/16: Doppler 200 Hz ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=94.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=69.5%
+  SNR  +4.0  R0=0.9950  R1=0.9950  R3=0.9950  R5=0.9950  rb=33.5%
+  SNR  +6.0  R0=0.9850  R1=0.9900  R3=0.9900  R5=0.9900  rb=12.0%
+  SNR  +8.0  R0=0.8900  R1=0.8950  R3=0.8950  R5=0.8950  rb=3.5%
+  SNR +10.0  R0=0.7500  R1=0.8800  R3=0.7500  R5=0.7500  rb=1.0%
+  SNR +12.0  R0=0.0600  R1=0.7500  R3=0.0600  R5=0.0600  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 50.9 min
+
+========== 10/16: Doppler 500 Hz ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=99.5%
+  SNR  +4.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=92.5%
+  SNR  +6.0  R0=0.9950  R1=1.0000  R3=0.9950  R5=1.0000  rb=78.5%
+  SNR  +8.0  R0=0.9600  R1=0.9950  R3=0.9600  R5=0.9950  rb=59.0%
+  SNR +10.0  R0=0.9000  R1=0.9950  R3=0.9550  R5=0.9950  rb=43.0%
+  SNR +12.0  R0=0.4500  R1=0.9950  R3=0.4500  R5=0.9950  rb=32.0%
+  SNR +14.0  R0=0.0000  R1=0.9550  R3=0.0000  R5=0.9550  rb=22.5%
+  SNR +16.0  R0=0.0000  R1=0.9000  R3=0.0000  R5=0.9000  rb=20.0%
+  SNR +18.0  R0=0.0000  R1=0.9000  R3=0.0000  R5=0.9000  rb=18.0%
+  Elapsed total: 57.3 min
+
+========== 11/16: Modulation QPSK ==========
+  SNR  -2.0  R0=0.7050  R1=0.7450  R3=0.7800  R5=0.7800  rb=22.5%
+  SNR  +0.0  R0=0.4150  R1=0.4400  R3=0.4700  R5=0.4700  rb=0.0%
+  SNR  +2.0  R0=0.0000  R1=0.0000  R3=0.3350  R5=0.3350  rb=0.0%
+  SNR  +4.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR  +6.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR  +8.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +10.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 61.1 min
+
+========== 12/16: DMRS AddPos 0 (sparse) ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=99.0%
+  SNR  +4.0  R0=0.7100  R1=0.7900  R3=0.8350  R5=0.8350  rb=57.5%
+  SNR  +6.0  R0=0.4200  R1=0.4600  R3=0.6550  R5=0.6550  rb=6.5%
+  SNR  +8.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +10.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 66.6 min
+
+========== 13/16: DMRS AddPos 2 (silent failure) ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +4.0  R0=0.7200  R1=0.7850  R3=1.0000  R5=0.7850  rb=100.0%
+  SNR  +6.0  R0=0.4200  R1=0.4600  R3=1.0000  R5=0.4600  rb=100.0%
+  SNR  +8.0  R0=0.0000  R1=0.0000  R3=1.0000  R5=0.0000  rb=100.0%
+  SNR +10.0  R0=0.0000  R1=0.0000  R3=1.0000  R5=0.0000  rb=98.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=1.0000  R5=0.0000  rb=89.5%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=1.0000  R5=0.0000  rb=87.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=1.0000  R5=0.0000  rb=84.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=1.0000  R5=0.0000  rb=83.5%
+  Elapsed total: 72.3 min
+
+========== 14/16: Delay 30 ns ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=95.5%
+  SNR  +2.0  R0=0.7200  R1=0.8050  R3=0.9750  R5=0.9750  rb=57.5%
+  SNR  +4.0  R0=0.5400  R1=0.5700  R3=0.5650  R5=0.5650  rb=43.0%
+  SNR  +6.0  R0=0.4600  R1=0.4800  R3=0.4700  R5=0.4700  rb=34.0%
+  SNR  +8.0  R0=0.4000  R1=0.4050  R3=0.4050  R5=0.4050  rb=23.0%
+  SNR +10.0  R0=0.3450  R1=0.3600  R3=0.3600  R5=0.3600  rb=16.5%
+  SNR +12.0  R0=0.3000  R1=0.3100  R3=0.3050  R5=0.3050  rb=7.5%
+  SNR +14.0  R0=0.0000  R1=0.2450  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 77.7 min
+
+========== 15/16: Delay 100 ns ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=97.0%
+  SNR  +2.0  R0=0.7550  R1=0.8250  R3=0.9300  R5=0.9300  rb=59.5%
+  SNR  +4.0  R0=0.5650  R1=0.6100  R3=0.6000  R5=0.6000  rb=46.5%
+  SNR  +6.0  R0=0.4800  R1=0.5000  R3=0.4850  R5=0.4850  rb=33.5%
+  SNR  +8.0  R0=0.4050  R1=0.4200  R3=0.4150  R5=0.4150  rb=20.5%
+  SNR +10.0  R0=0.3500  R1=0.3650  R3=0.3550  R5=0.3550  rb=5.5%
+  SNR +12.0  R0=0.0000  R1=0.3000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 83.1 min
+
+========== 16/16: Delay 1000 ns ==========
+  SNR  -2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +0.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=100.0%
+  SNR  +2.0  R0=1.0000  R1=1.0000  R3=1.0000  R5=1.0000  rb=87.5%
+  SNR  +4.0  R0=0.0000  R1=0.8150  R3=1.0000  R5=1.0000  rb=1.0%
+  SNR  +6.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR  +8.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +10.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +12.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +14.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +16.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  SNR +18.0  R0=0.0000  R1=0.0000  R3=0.0000  R5=0.0000  rb=0.0%
+  Elapsed total: 88.4 min
+
+==== Session 4 complete — 88.4 min ====
+
+--- 10%-BLER operating SNR (R0/R1/R3/R5) ---
+Scenario                             R0     R1     R3     R5     R5-R1 mean RB%
+----------------------------------------------------------------------------------------
+CDL-C 300ns 5Hz 16QAM AddPos1      6.33   6.35   6.36   6.36     +0.01   26.8%
+Channel CDL-B                      8.50  10.50  10.50  10.50     -0.00   31.9%
+Channel CDL-D                      4.50   4.50   4.50   4.50     +0.00   23.5%
+Channel TDL-B                     10.49  10.49  10.49  10.49     -0.00   37.8%
+Channel TDL-C                     10.43  10.43  10.43  10.43     -0.01   38.5%
+Channel TDL-D                      8.41   8.44   8.43   8.43     -0.01   34.7%
+Channel TDL-E                      6.50   8.49   8.38   8.38     -0.10   34.4%
+Doppler 50 Hz                     10.38  10.39  10.38  10.38     -0.00   26.0%
+Doppler 200 Hz                    11.60  12.45  11.60  11.60     -0.86   28.5%
+Doppler 500 Hz                    12.36    NaN  12.36    NaN       NaN   60.5%
+Modulation QPSK                    0.34   0.35   2.30   2.30     +1.94    2.0%
+DMRS AddPos 0 (sparse)             6.34   6.36   6.43   6.43     +0.07   33.0%
+DMRS AddPos 2 (silent failure)     6.34   6.36    NaN   6.36     +0.00   94.7%
+Delay 30 ns                       12.27  14.23  12.28  12.28     -1.95   34.3%
+Delay 100 ns                      10.31  12.27  10.31  10.31     -1.96   33.0%
+Delay 1000 ns                      2.50   4.47   4.50   4.50     +0.03   26.2%
