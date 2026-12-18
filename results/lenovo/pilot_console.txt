@@ -1,0 +1,23 @@
+campaign_run.m SHA-256 26c99dec52089a26e7d328dd9e1804c8cc8853480b4575fa37aaf1ba2d1e19a4
+3 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 3 workers.
+finished 3 units in 59.8 s
+6 dB BLER: R0 0.375  R1-LS 0.450  R1-LMMSE 0.390  R3 0.435  R5 0.435  R5c 0.435 | rollback R5 19.0% R5c 3.5% | slot ms median 207 p95 364
+10 dB BLER: R0 0.055  R1-LS 0.085  R1-LMMSE 0.065  R3 0.065  R5 0.065  R5c 0.065 | rollback R5 2.5% R5c 10.0% | slot ms median 165 p95 329
+14 dB BLER: R0 0.000  R1-LS 0.000  R1-LMMSE 0.000  R3 0.000  R5 0.000  R5c 0.000 | rollback R5 0.0% R5c 14.5% | slot ms median 160 p95 295
+same as verified version: 1
+campaign_run.m SHA-256 26c99dec52089a26e7d328dd9e1804c8cc8853480b4575fa37aaf1ba2d1e19a4
+12 units, 0 already done
+Parallel pool using the 'Processes' profile is shutting down.
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 12 workers.
+finished 12 units in 35.1 s
+12 workers: mean slot 218 ms, sustained 55.9 slots/s
+campaign_run.m SHA-256 26c99dec52089a26e7d328dd9e1804c8cc8853480b4575fa37aaf1ba2d1e19a4
+18 units, 0 already done
+Parallel pool using the 'Processes' profile is shutting down.
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 18 workers.
+finished 18 units in 39.0 s
+18 workers: mean slot 275 ms, sustained 66.1 slots/s

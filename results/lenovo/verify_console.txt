@@ -1,0 +1,27 @@
+4 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 10 workers.
+finished 4 units in 57.4 s
+paper mode baseline 4 dB: max |d diff|=0, BLER R0/R1/R3 = 0.715/0.730/0.785 vs 0.715/0.730/0.785
+paper mode baseline 6 dB: max |d diff|=0, BLER R0/R1/R3 = 0.395/0.425/0.445 vs 0.395/0.425/0.445
+paper mode dmrs_0 4 dB: max |d diff|=0, BLER R0/R1/R3 = 0.710/0.790/0.835 vs 0.710/0.790/0.835
+paper mode dmrs_0 6 dB: max |d diff|=0, BLER R0/R1/R3 = 0.420/0.460/0.655 vs 0.420/0.460/0.655
+5 units, 0 already done
+finished 5 units in 56.5 s
+5 units, 0 already done
+finished 5 units in 45.9 s
+campaign_baseline_snr+10.0_seed01_n200 lag-1 |corr|: gain 0.104, mean removed 0.108, power 0.032
+campaign_chan_CDLD_snr+10.0_seed01_n200 lag-1 |corr|: gain 0.915, mean removed 0.066, power 0.021
+campaign_chan_TDLB_snr+10.0_seed01_n200 lag-1 |corr|: gain 0.036, mean removed 0.042, power 0.003
+campaign_chan_TDLD_snr+10.0_seed01_n200 lag-1 |corr|: gain 0.898, mean removed 0.098, power 0.021
+campaign_dop_500_snr+10.0_seed01_n200  lag-1 |corr|: gain 0.084, mean removed 0.084, power 0.009
+paper_baseline_snr+10.0_seed01_n200    lag-1 |corr|: gain 1.000, mean removed 1.000, power 1.000
+paper_chan_CDLD_snr+10.0_seed01_n200   lag-1 |corr|: gain 1.000, mean removed 1.000, power 1.000
+paper_chan_TDLB_snr+10.0_seed01_n200   lag-1 |corr|: gain 1.000, mean removed 1.000, power 0.999
+paper_chan_TDLD_snr+10.0_seed01_n200   lag-1 |corr|: gain 1.000, mean removed 1.000, power 0.999
+paper_dop_500_snr+10.0_seed01_n200     lag-1 |corr|: gain 0.670, mean removed 0.670, power 0.288
+1 units, 0 already done
+finished 1 units in 20.8 s
+1 units, 0 already done
+finished 1 units in 4.8 s
+serial vs parallel: CRC equal=1, largest relative difference=1.32234e-13

@@ -1,0 +1,37 @@
+==== Session 5 GPU v4: latency benchmark - 18-Dec-2026 14:10:34 ====
+R5_init.mat: 6.9 MB at C:\Users\yelna\OneDrive\Documents\Matlabfull\paper3_session2\R5_init.mat
+STClipLayer.m: 1242 bytes at C:\Users\yelna\Downloads\Paper 3\STClipLayer.m
+STClipLayer resolved to: C:\Users\yelna\Downloads\Paper 3\STClipLayer.m
+
+GPU: Quadro RTX 6000
+  Compute capability: 7.5
+  Available memory: 24.5 GB
+
+Loading R5_init.mat...
+  netR3 loaded: class = dlnetwork
+
+GPU warmup...
+  LLR vector length: 14976 bits
+
+Running 100 timing reps (after 10 warmup)...
+
+========================================================
+Per-slot latency (ms), 100 reps, Quadro RTX 6000
+========================================================
+  Component                            mean   median      std      min      max
+  --------------------------------------------------------------------------------
+  R0 perfect-CSI MMSE                3.3883   3.5351   0.5204   2.6340   5.5980
+  R1 practical MMSE                 12.2632  13.1491   1.6638   9.3578  16.2040
+  R3 DeepRx_2M forward              22.2515  21.6413   3.2153  19.9253  44.5703
+  R5 detector (bit-disagree)         0.1773   0.1771   0.0201   0.1271   0.2328
+  R5c detector (confidence)          0.7444   0.7710   0.0602   0.6277   0.8444
+  LDPC decode                        8.6214   8.4713   0.6058   7.8890  10.9878
+
+Total per-receiver per-slot latency (ms):
+  R0  =  12.010
+  R1  =  20.885
+  R3  =  30.873
+  R5  =  43.313
+  R5c =  43.881
+
+Saved: C:\Users\yelna\Downloads\Paper 3\paper3-tccn-revision\results\lenovo\L0_repro\session5_gpu_latency.mat

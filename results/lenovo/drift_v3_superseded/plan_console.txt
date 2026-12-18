@@ -1,0 +1,13 @@
+    scenario    points    first    last                                                                         noCrossing                                                                     
+    ________    ______    _____    ____    ____________________________________________________________________________________________________________________________________________________
+
+     "I1a"         9         8       12    "R0"                                                                                                                                                
+     "I1b"         3        18       30    "R0 R1LS R1LMMSE R3 R5_LS R5c_LS G1_LS G1q_LS G2_LS H5_LS H5c_LS CRC_LS R5_LMMSE R5c_LMMSE G1_LMMSE G1q_LMMSE G2_LMMSE H5_LMMSE H5c_LMMSE CRC_LMMSE"
+     "I2a"        16         7     22.5    "R0 R3 G1_LS G1q_LS G2_LS G1_LMMSE G1q_LMMSE G2_LMMSE"                                                                                              
+     "I2b"        24        13       26    "R0 R1LS R3 R5c_LS G1_LS G1q_LS G2_LS H5c_LS G1_LMMSE G1q_LMMSE G2_LMMSE"                                                                           
+     "I3a"         3        18       30    "R0 R1LS R1LMMSE R3 R5_LS R5c_LS G1_LS G1q_LS G2_LS H5_LS H5c_LS CRC_LS R5_LMMSE R5c_LMMSE G1_LMMSE G1q_LMMSE G2_LMMSE H5_LMMSE H5c_LMMSE CRC_LMMSE"
+     "I3b"         3        18       30    "R0 R1LS R1LMMSE R3 R5_LS R5c_LS G1_LS G1q_LS G2_LS H5_LS H5c_LS CRC_LS R5_LMMSE R5c_LMMSE G1_LMMSE G1q_LMMSE G2_LMMSE H5_LMMSE H5c_LMMSE CRC_LMMSE"
+     "I4a"        10       7.5       12    "none"                                                                                                                                              
+     "I4b"         3        18       30    "R0 R1LS R1LMMSE R3 R5_LS R5c_LS G1_LS G1q_LS G2_LS H5_LS H5c_LS CRC_LS R5_LMMSE R5c_LMMSE G1_LMMSE G1q_LMMSE G2_LMMSE H5_LMMSE H5c_LMMSE CRC_LMMSE"
+
+71 SNR points, 142000 slots, projected 0.66 h at 59.9 slots/s

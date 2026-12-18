@@ -1,0 +1,9 @@
+FFT 512, fs 7.68 MHz, CP lengths [36 40]
+CFO 300 Hz: measured 300.25 Hz, phase at slot start -0.006 rad, EVM after common phase -28.8 dB
+CFO 750 Hz: measured 750.63 Hz, phase at slot start -0.015 rad, EVM after common phase -20.8 dB
+Timing -0.25 CP: shift -9 samples, measured ramp -9.00 samples, residual after ramp -311.2 dB
+Timing +0.25 CP: shift 9 samples, measured ramp 9.00 samples, residual after ramp -11.3 dB
+Phase noise 200 Hz: variance of phase step between symbols 0.0640 rad^2, Wiener theory 0.0618 (averaged over the FFT window)
+Phase noise 1000 Hz: variance of phase step between symbols 0.3067 rad^2, Wiener theory 0.3090 (averaged over the FFT window)
+Interference SIR 10 dB: measured mean 9.99 dB, 72 subcarriers every time, start PRB 0 to 20 (21 different)
+Interference SIR 0 dB: measured mean 0.00 dB, 72 subcarriers every time, start PRB 0 to 20 (21 different)

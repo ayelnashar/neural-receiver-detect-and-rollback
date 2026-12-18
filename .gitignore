@@ -1,0 +1,27 @@
+# Allowlist: everything is ignored unless named here
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/STATUS.md
+!/code/
+!/reports/
+!/results/
+# MathWorks material and scripts containing MathWorks example code
+/code/mathworks_example_*/
+/code/original/*
+!/code/original/STClipLayer.m
+/code/lenovo/L0_session5_full_gpu_v4.m
+/code/lenovo/L0c_R5_gpu.m
+/code/lenovo/L1_slot.m
+*.mat
+*.mlx
+*.slx
+# raw per-slot records, caches, archives
+campaign_*_snr*.csv
+paper_*_snr*.csv
+*.part
+__pycache__/
+*.zip
+/results/lenovo/drift/send/
+/code/original/session5_gpu_log.txt

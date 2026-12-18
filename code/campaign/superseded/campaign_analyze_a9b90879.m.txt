@@ -1,0 +1,49 @@
+function [P, O] = campaign_analyze(folder)
+%campaign_analyze  Offline selection rules and statistics from campaign_run CSVs.
+% P: one row per scenario, SNR and stream/rule: BLER with Wilson 95% interval,
+%    false-trust rate (R3 chosen, R3 fails, R1 passes) and harmful-rollback
+%    rate (R1 chosen, R1 fails, R3 passes), per slot.
+% O: one row per scenario and stream/rule: SNR at 10% BLER and, for the
+%    detectors, the rollback rate at the simulated SNR nearest that crossing.
+%    Rollback is not reported anywhere else and is never averaged over SNR.
+% Crossing: linear in SNR and log10(BLER) between the two points around 10%;
+%    linear in BLER if one of them has no errors. No floor value is substituted.
+f = dir(fullfile(folder,'campaign_*.csv')); T = cell(numel(f),1);
+for k=1:numel(f), T{k} = readtable(fullfile(folder,f(k).name),'TextType','string'); end
+T = vertcat(T{:}); assert(isscalar(unique(T.scriptSHA)),'Records come from different script versions');
+assert(height(unique(T(:,{'scenarioIdx','snrIdx','seedIdx','slotIdx'})))==height(T),'Duplicate slots');
+P = table; O = table;
+for sc = unique(T.scenario).'
+    A = T(T.scenario==sc,:); snr = unique(A.snr_dB).'; B = []; RB = []; names = strings(0);
+    for s = snr
+        x = A(A.snr_dB==s,:); n = height(x); e3 = logical(x.crcErr_R3); row = table;
+        add = @(name,e,rb,ft,hr)table(sc,s,name,n,mean(e),wil(sum(e),n,-1),wil(sum(e),n,1),rb,ft,hr, ...
+            'VariableNames',{'scenario','snr_dB','rule','slots','BLER','lo95','hi95','rb_','falseTrust','harmfulRollback'});
+        for r = ["R0","R1LS","R1LMMSE","R3"], row = [row; add(r,logical(x.("crcErr_"+r)),NaN,NaN,NaN)]; end %#ok<AGROW>
+        for v = ["LS","LMMSE"]
+            e1 = logical(x.("crcErr_R1"+v)); d = x.("d_"+v); c = x.("nS_"+v)>0 & ~(x.("vote_"+v)>0.5);
+            for q = {"R5_"+v, d>0.05; "R5c_"+v, c}.'
+                b = q{2}; e = e3; e(b) = e1(b);
+                row = [row; add(q{1},e,mean(b),mean(~b&e3&~e1),mean(b&e1&~e3))]; %#ok<AGROW>
+            end
+            row = [row; add("CRC_"+v,e1&e3,NaN,NaN,NaN)]; %#ok<AGROW>
+        end
+        P = [P; row]; B = [B, row.BLER]; RB = [RB, row.rb_]; names = row.rule; %#ok<AGROW>
+    end
+    for k=1:numel(names)
+        c = cross10(snr,B(k,:)); rb = NaN; at = NaN;
+        if ~isnan(c) && any(~isnan(RB(k,:))), [~,j] = min(abs(snr-c)); rb = RB(k,j); at = snr(j); end
+        O = [O; table(sc,names(k),c,at,rb,'VariableNames',{'scenario','rule','snr_at_10pct','rollback_snr','rollback_rate'})]; %#ok<AGROW>
+    end
+end
+P.rb_ = [];
+writetable(P,fullfile(folder,'summary_points.csv')); writetable(O,fullfile(folder,'summary_operating.csv'));
+end
+function v = wil(k,n,s)
+z=1.959964; p=k/n; v=(p+z^2/(2*n)+s*z*sqrt(p*(1-p)/n+z^2/(4*n^2)))/(1+z^2/n); v=min(max(v,0),1);
+end
+function c = cross10(s,b)
+c=NaN; i=find(b(1:end-1)>0.1 & b(2:end)<=0.1,1); if isempty(i), return; end
+if b(i+1)>0, g=@log10; else, g=@(x)x; end
+c=s(i)+(g(0.1)-g(b(i)))/(g(b(i+1))-g(b(i)))*(s(i+1)-s(i));
+end

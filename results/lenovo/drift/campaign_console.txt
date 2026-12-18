@@ -1,0 +1,35 @@
+campaign_run.m SHA-256 6c721b198a61697acb53e1df833bcd936bca372d290b81bdc9b6d121e2a6f742
+90 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 18 workers.
+finished 90 units in 281.5 s
+I1a done, 1 of 8 scenarios, 0.09 h elapsed
+campaign_run.m SHA-256 6c721b198a61697acb53e1df833bcd936bca372d290b81bdc9b6d121e2a6f742
+30 units, 0 already done
+finished 30 units in 126.5 s
+I1b done, 2 of 8 scenarios, 0.12 h elapsed
+campaign_run.m SHA-256 6c721b198a61697acb53e1df833bcd936bca372d290b81bdc9b6d121e2a6f742
+130 units, 0 already done
+finished 130 units in 335.0 s
+I2a done, 3 of 8 scenarios, 0.22 h elapsed
+campaign_run.m SHA-256 6c721b198a61697acb53e1df833bcd936bca372d290b81bdc9b6d121e2a6f742
+250 units, 0 already done
+finished 250 units in 675.0 s
+I2b done, 4 of 8 scenarios, 0.40 h elapsed
+campaign_run.m SHA-256 6c721b198a61697acb53e1df833bcd936bca372d290b81bdc9b6d121e2a6f742
+30 units, 0 already done
+finished 30 units in 93.9 s
+I3a done, 5 of 8 scenarios, 0.43 h elapsed
+campaign_run.m SHA-256 6c721b198a61697acb53e1df833bcd936bca372d290b81bdc9b6d121e2a6f742
+30 units, 0 already done
+finished 30 units in 101.7 s
+I3b done, 6 of 8 scenarios, 0.46 h elapsed
+campaign_run.m SHA-256 6c721b198a61697acb53e1df833bcd936bca372d290b81bdc9b6d121e2a6f742
+100 units, 0 already done
+finished 100 units in 253.8 s
+I4a done, 7 of 8 scenarios, 0.53 h elapsed
+campaign_run.m SHA-256 6c721b198a61697acb53e1df833bcd936bca372d290b81bdc9b6d121e2a6f742
+30 units, 0 already done
+finished 30 units in 101.3 s
+I4b done, 8 of 8 scenarios, 0.56 h elapsed
+DRIFT CAMPAIGN COMPLETE: 138000 slots

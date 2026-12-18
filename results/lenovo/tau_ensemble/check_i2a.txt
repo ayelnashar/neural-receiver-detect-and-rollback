@@ -1,0 +1,2 @@
+part "I2a_original": 16 rows; largest difference of crossings, gains, BLER, rollback, harmful rollback, false trust: 0
+intervals with other random draws: 24 compared, 0 differ by more than 0.1 dB, largest 0.029 dB (I2a, original pre-registered definition LS tau0.10 mine [-1.46, -0.66], file [-1.48, -0.66])

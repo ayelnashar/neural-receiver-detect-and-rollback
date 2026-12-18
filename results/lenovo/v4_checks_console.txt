@@ -1,0 +1,30 @@
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 18 workers.
+C1          10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+C2          10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+C3          10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+C4           5.0 dB against 48b5440e: 35 of 35 columns bit-identical
+C5           7.5 dB against 48b5440e: 35 of 35 columns bit-identical
+C6          10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+baseline    10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+chan_CDLB   10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+chan_CDLD    4.0 dB against 48b5440e: 35 of 35 columns bit-identical
+chan_TDLB   10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+chan_TDLC   10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+chan_TDLD   10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+chan_TDLE    7.0 dB against 48b5440e: 35 of 35 columns bit-identical
+dmrs_0      10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+dmrs_2      10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+dop_200     10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+dop_50      10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+dop_500     10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+ds_1000ns   10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+ds_100ns    10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+ds_30ns     10.0 dB against 48b5440e: 35 of 35 columns bit-identical
+mod_QPSK     3.0 dB against 48b5440e: 35 of 35 columns bit-identical
+I1a         10.0 dB against 06e05061: 39 of 39 columns bit-identical
+I1b         10.0 dB against 06e05061: 39 of 39 columns bit-identical
+I2b         10.0 dB against 06e05061: 39 of 39 columns bit-identical
+I3a         10.0 dB against 06e05061: 39 of 39 columns bit-identical
+I3b         10.0 dB against 06e05061: 39 of 39 columns bit-identical
+scenarios with any difference: 0 of 27

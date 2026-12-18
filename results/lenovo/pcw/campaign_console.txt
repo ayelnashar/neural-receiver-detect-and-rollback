@@ -1,0 +1,6 @@
+campaign_run.m SHA-256 9e3a2f737023673bac6d829be8d1f038524854e7dc9b1d107ae917eec106cbac
+220 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 18 workers.
+finished 220 units in 652.0 s
+P_CW COMPLETE: 72 rows

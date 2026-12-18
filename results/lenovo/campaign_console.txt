@@ -1,0 +1,91 @@
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+110 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 18 workers.
+finished 110 units in 364.6 s
+C1 done, 1 of 22 scenarios, 0.11 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+100 units, 0 already done
+finished 100 units in 262.3 s
+C2 done, 2 of 22 scenarios, 0.18 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+130 units, 0 already done
+finished 130 units in 348.8 s
+C3 done, 3 of 22 scenarios, 0.28 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+170 units, 0 already done
+finished 170 units in 347.0 s
+C4 done, 4 of 22 scenarios, 0.38 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+90 units, 0 already done
+finished 90 units in 250.0 s
+C5 done, 5 of 22 scenarios, 0.45 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+160 units, 0 already done
+finished 160 units in 375.7 s
+C6 done, 6 of 22 scenarios, 0.55 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+100 units, 0 already done
+finished 100 units in 247.9 s
+baseline done, 7 of 22 scenarios, 0.62 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+100 units, 0 already done
+finished 100 units in 253.9 s
+chan_CDLB done, 8 of 22 scenarios, 0.69 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+90 units, 0 already done
+finished 90 units in 221.8 s
+chan_CDLD done, 9 of 22 scenarios, 0.75 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+90 units, 0 already done
+finished 90 units in 253.8 s
+chan_TDLB done, 10 of 22 scenarios, 0.82 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+80 units, 0 already done
+finished 80 units in 232.1 s
+chan_TDLC done, 11 of 22 scenarios, 0.89 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+100 units, 0 already done
+finished 100 units in 273.2 s
+chan_TDLD done, 12 of 22 scenarios, 0.96 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+100 units, 0 already done
+finished 100 units in 280.4 s
+chan_TDLE done, 13 of 22 scenarios, 1.04 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+80 units, 0 already done
+finished 80 units in 206.4 s
+dmrs_0 done, 14 of 22 scenarios, 1.10 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+90 units, 0 already done
+finished 90 units in 236.7 s
+dmrs_2 done, 15 of 22 scenarios, 1.16 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+90 units, 0 already done
+finished 90 units in 223.3 s
+dop_200 done, 16 of 22 scenarios, 1.23 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+80 units, 0 already done
+finished 80 units in 209.7 s
+dop_50 done, 17 of 22 scenarios, 1.28 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+210 units, 0 already done
+finished 210 units in 514.3 s
+dop_500 done, 18 of 22 scenarios, 1.43 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+90 units, 0 already done
+finished 90 units in 233.2 s
+ds_1000ns done, 19 of 22 scenarios, 1.49 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+100 units, 0 already done
+finished 100 units in 249.1 s
+ds_100ns done, 20 of 22 scenarios, 1.56 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+90 units, 0 already done
+finished 90 units in 221.6 s
+ds_30ns done, 21 of 22 scenarios, 1.62 h elapsed
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+90 units, 0 already done
+finished 90 units in 185.2 s
+mod_QPSK done, 22 of 22 scenarios, 1.68 h elapsed
+CAMPAIGN COMPLETE: 468000 slots

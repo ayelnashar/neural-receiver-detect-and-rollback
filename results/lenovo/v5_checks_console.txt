@@ -1,0 +1,7 @@
+campaign_run.m SHA-256 9e3a2f737023673bac6d829be8d1f038524854e7dc9b1d107ae917eec106cbac
+1 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 1 workers.
+finished 1 units in 53.6 s
+9e3a2f73 against 6c721b19: 35 of 35 v4 columns bit-identical; new columns: p_cw_R1LMMSE p_cw_R1LS p_cw_R3
+0 <= p_cw <= raw bit error rate and p_cw*G is an integer in every slot

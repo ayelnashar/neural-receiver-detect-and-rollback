@@ -1,0 +1,21 @@
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+1 units, 1 already done
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+1 units, 1 already done
+campaign_run.m SHA-256 48b5440e07fdedeee3811698e583b223fca86d544a39e590b5b1b79719dddb8e
+1 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 1 workers.
+finished 1 units in 55.9 s
+v2 worker (as in the v1 pilot) against v1: 34 of 34 data columns exactly equal over 200 rows; differing: ; largest relative difference 0
+v2 serial against v1: 32 of 34 data columns exactly equal over 200 rows; differing: nmse_LMMSE_dB, nvar_LMMSE; largest relative difference 5.76744e-13
+R0: CRC differences GPU vs CPU 0 of 200; coded-bit error count differs in 0 slots
+R1LS: CRC differences GPU vs CPU 0 of 200; coded-bit error count differs in 0 slots
+R1LMMSE: CRC differences GPU vs CPU 0 of 200; coded-bit error count differs in 0 slots
+R3: CRC differences GPU vs CPU 0 of 200; coded-bit error count differs in 0 slots
+d_LS: differs in 0 slots, max |diff| 0
+vote_LS: differs in 0 slots, max |diff| 0
+d_LMMSE: differs in 0 slots, max |diff| 0
+vote_LMMSE: differs in 0 slots, max |diff| 0
+R5 decisions differing: LS 0, LMMSE 0; R5c: LS 0, LMMSE 0
+median slot ms: GPU 171, CPU 464

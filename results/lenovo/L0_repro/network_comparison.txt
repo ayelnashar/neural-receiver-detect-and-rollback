@@ -1,0 +1,21 @@
+         net: [11 dlnetwork]
+    netParam: [11 struct]
+
+network variable: net
+layers 108 vs 108, learnables 146 vs 146, state rows 46 vs 46
+parameters 1232516 vs 1232516
+same-size tensors 146/146
+max abs weight difference 0
+max abs state difference 0
+output size [312   14    4] vs [312   14    4]
+max abs output difference 0 (output max 27.1817)
+                F: 312
+                S: 14
+      NrxChannels: 10
+     NbitChannels: 4
+      HeadInputCh: 14
+       HeadHidden: 64
+        HeadDepth: 4
+         DeltaMax: 1.3863
+    PenaltyLambda: 1.0000e-04
+

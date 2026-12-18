@@ -1,0 +1,14 @@
+item,mean,median,std,p95,min,max,ran,error
+R1_CPU,12.985336,13.00765,0.773149460705948,14.2814,11.729,15.4315,1,
+R3only,25.63357,25.12535,1.67329744561902,29.7225,24.2034,33.6606,1,
+R5_serial,42.515175,42.01065,2.68975644920416,46.1861,38.2587,56.853,1,
+R5_bg,NaN,NaN,NaN,NaN,NaN,NaN,0,One or more futures resulted in an error. <- Use of nrPUSCHDecode with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker. <- Use of nrPUSCHDecode with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker.
+R5c_bg,NaN,NaN,NaN,NaN,NaN,NaN,0,One or more futures resulted in an error. <- Use of nrPUSCHDecode with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker. <- Use of nrPUSCHDecode with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker.
+R5_proc2,80.82001,79.46005,9.8807227838766,94.09405,68.9631,97.1589,1,
+R5c_proc2,84.118096,88.92325,9.32389274618751,95.90895,69.9326,100.492,1,
+R5_procR1,54.290112,53.07745,4.12989728172897,62.158,48.9125,66.7586,1,
+R5c_procR1,52.147099,51.07355,2.71151238694284,58.31895,49.0798,63.3509,1,
+dec2_serial,16.256695,16.05975,1.12174580218614,18.95665,14.1697,19.7142,1,
+dec2_bg,NaN,NaN,NaN,NaN,NaN,NaN,0,One or more futures resulted in an error. <- Use of TransportChannelDecoder.stepImpl with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker. <- Use of TransportChannelDecoder.stepImpl with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker.
+dec2_proc,43.471999,42.86035,2.42179283570868,48.9699,38.714,50.7257,1,
+CRC_async_procdec,73.568121,72.038,3.23305129105071,80.47175,70.053,83.9183,1,

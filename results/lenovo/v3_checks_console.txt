@@ -1,0 +1,17 @@
+FFT 512, fs 7.68 MHz, CP lengths [36 40]
+CFO 300 Hz: measured 300.25 Hz, phase at slot start -0.006 rad, EVM after common phase -28.8 dB
+CFO 750 Hz: measured 750.63 Hz, phase at slot start -0.015 rad, EVM after common phase -20.8 dB
+Timing -0.50 CP: shift -18 samples, measured ramp -18.00 samples, residual after ramp -311.2 dB
+   same shift with the toolbox default window: residual -311.2 dB
+Timing +0.25 CP: shift 9 samples, measured ramp 9.00 samples, residual after ramp -11.3 dB
+   same shift with the toolbox default window: residual -28.3 dB
+Phase noise 200 Hz: variance of phase step between symbols 0.0640 rad^2, Wiener theory 0.0618 (averaged over the FFT window)
+Phase noise 1000 Hz: variance of phase step between symbols 0.3067 rad^2, Wiener theory 0.3090 (averaged over the FFT window)
+Interference SIR 10 dB: measured mean 9.99 dB, 72 subcarriers every time, start PRB 0 to 20 (21 different)
+Interference SIR 0 dB: measured mean 0.00 dB, 72 subcarriers every time, start PRB 0 to 20 (21 different)
+campaign_run.m SHA-256 06e05061be39471f88541d35eeb9ba2324a3bb844b931d505a6e29a82386a429
+1 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 1 workers.
+finished 1 units in 53.7 s
+v3 against v2 campaign file: 35 of 35 columns bit-identical over 200 rows

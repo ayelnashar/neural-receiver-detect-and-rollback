@@ -1,0 +1,31 @@
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 18 workers.
+campaign_run.m SHA-256 06e05061be39471f88541d35eeb9ba2324a3bb844b931d505a6e29a82386a429
+17 units, 0 already done
+finished 17 units in 78.6 s
+    scenario       rule        snr_at_10pct
+    ________    ___________    ____________
+
+     "I2a"      "R0"                 NaN   
+     "I2a"      "R1LS"            20.549   
+     "I2a"      "R1LMMSE"         8.9262   
+     "I2a"      "R3"                 NaN   
+     "I2a"      "R5_LS"           20.549   
+     "I2a"      "R5c_LS"          20.549   
+     "I2a"      "G1_LS"              NaN   
+     "I2a"      "G1q_LS"             NaN   
+     "I2a"      "G2_LS"              NaN   
+     "I2a"      "H5_LS"           20.549   
+     "I2a"      "H5c_LS"          20.549   
+     "I2a"      "CRC_LS"          20.549   
+     "I2a"      "R5_LMMSE"        8.9262   
+     "I2a"      "R5c_LMMSE"       8.9262   
+     "I2a"      "G1_LMMSE"           NaN   
+     "I2a"      "G1q_LMMSE"          NaN   
+     "I2a"      "G2_LMMSE"           NaN   
+     "I2a"      "H5_LMMSE"        8.9262   
+     "I2a"      "H5c_LMMSE"       8.9262   
+     "I2a"      "CRC_LMMSE"       8.9262   
+
+7 7.5 8 8.5 9 9.5 10 10.5 19 19.5 20 20.5 21 21.5 22 22.5 30
+17 points, 34000 slots, projected 0.22 h at 42.9 slots/s

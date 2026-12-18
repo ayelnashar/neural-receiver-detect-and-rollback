@@ -1,0 +1,62 @@
+     scenario      buffer      receiver     Pfail      Pcond 
+    __________    _________    ________    _______    _______
+
+    "baseline"    "cleared"      "R0"      0.09875    0.91772
+    "baseline"    "cleared"      "R1"      0.12187    0.98454
+    "baseline"    "cleared"      "R3"         0.13    0.97101
+    "baseline"    "cleared"      "R5"         0.13    0.97101
+    "baseline"    "kept"         "R0"      0.13875          1
+    "baseline"    "kept"         "R1"      0.14438          1
+    "baseline"    "kept"         "R3"      0.15375          1
+    "baseline"    "kept"         "R5"      0.15375          1
+    "dop_500"     "cleared"      "R0"         0.19    0.70627
+    "dop_500"     "cleared"      "R1"       0.4075    0.70615
+    "dop_500"     "cleared"      "R3"      0.22062    0.75568
+    "dop_500"     "cleared"      "R5"      0.38562    0.69268
+    "dop_500"     "kept"         "R0"      0.53812          1
+    "dop_500"     "kept"         "R1"       0.9675          1
+    "dop_500"     "kept"         "R3"        0.545          1
+    "dop_500"     "kept"         "R5"       0.9675          1
+    "ds_30ns"     "cleared"      "R0"      0.21563    0.99125
+    "ds_30ns"     "cleared"      "R1"      0.23125    0.97826
+    "ds_30ns"     "cleared"      "R3"      0.22437    0.98599
+    "ds_30ns"     "cleared"      "R5"      0.22437    0.98599
+    "ds_30ns"     "kept"         "R0"      0.25562          1
+    "ds_30ns"     "kept"         "R1"      0.29625          1
+    "ds_30ns"     "kept"         "R3"      0.26312          1
+    "ds_30ns"     "kept"         "R5"      0.26312          1
+
+     scenario     snr_dB     buffer      receiver    fails    Pfail    nPrevFail    nBothFail    Pfail_prevFail    Pfail_prevPass    longestRun
+    __________    ______    _________    ________    _____    _____    _________    _________    ______________    ______________    __________
+
+    "baseline"       6      "kept"         "R0"        79     0.395        78           78                1          0.0082645           79    
+    "baseline"       6      "kept"         "R1"        85     0.425        84           84                1          0.0086957           85    
+    "baseline"       6      "kept"         "R3"        89     0.445        88           88                1           0.009009           89    
+    "dop_500"       10      "kept"         "R0"       180       0.9       179          179                1               0.05          180    
+    "dop_500"       10      "kept"         "R1"       199     0.995       198          198                1                  1          199    
+    "dop_500"       10      "kept"         "R3"       191     0.955       190          190                1            0.11111          191    
+    "dop_500"       14      "kept"         "R0"         0         0         0            0              NaN                  0            0    
+    "dop_500"       14      "kept"         "R1"       191     0.955       190          190                1            0.11111          191    
+    "dop_500"       14      "kept"         "R3"         0         0         0            0              NaN                  0            0    
+    "ds_30ns"       12      "kept"         "R0"        60       0.3        59           59                1          0.0071429           60    
+    "ds_30ns"       12      "kept"         "R1"        62      0.31        61           61                1          0.0072464           62    
+    "ds_30ns"       12      "kept"         "R3"        61     0.305        60           60                1          0.0071942           61    
+    "ds_30ns"       14      "kept"         "R0"         0         0         0            0              NaN                  0            0    
+    "ds_30ns"       14      "kept"         "R1"        49     0.245        48           48                1          0.0066225           49    
+    "ds_30ns"       14      "kept"         "R3"         0         0         0            0              NaN                  0            0    
+    "baseline"       6      "cleared"      "R0"        33     0.165        33           29          0.87879           0.024096           27    
+    "baseline"       6      "cleared"      "R1"        50      0.25        50           48             0.96           0.013423           48    
+    "baseline"       6      "cleared"      "R3"        54      0.27        54           50          0.92593           0.027586           49    
+    "dop_500"       10      "cleared"      "R0"        16      0.08        16            7           0.4375            0.04918            3    
+    "dop_500"       10      "cleared"      "R1"        78      0.39        78           38          0.48718            0.33058            4    
+    "dop_500"       10      "cleared"      "R3"        21     0.105        21            8          0.38095           0.073034            3    
+    "dop_500"       14      "cleared"      "R0"         0         0         0            0              NaN                  0            0    
+    "dop_500"       14      "cleared"      "R1"        27     0.135        27            7          0.25926            0.11628            2    
+    "dop_500"       14      "cleared"      "R3"         0         0         0            0              NaN                  0            0    
+    "ds_30ns"       12      "cleared"      "R0"        27     0.135        27           26          0.96296           0.005814           27    
+    "ds_30ns"       12      "cleared"      "R1"        31     0.155        31           30          0.96774          0.0059524           31    
+    "ds_30ns"       12      "cleared"      "R3"        30      0.15        30           29          0.96667          0.0059172           30    
+    "ds_30ns"       14      "cleared"      "R0"         0         0         0            0              NaN                  0            0    
+    "ds_30ns"       14      "cleared"      "R1"         3     0.015         3            1          0.33333           0.010204            2    
+    "ds_30ns"       14      "cleared"      "R3"         0         0         0            0              NaN                  0            0    
+

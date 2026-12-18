@@ -1,0 +1,3 @@
+files 220 (expected 220), rows 44000 (expected 44000), distinct seeds 44000, bad 0
+slots also in the v2 campaign: 10000, columns that differ: none
+largest difference of a mean: 7.2e-16; largest shift of an interval limit with other draws: 8% of the interval width

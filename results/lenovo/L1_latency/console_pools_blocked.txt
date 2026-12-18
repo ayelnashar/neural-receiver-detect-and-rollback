@@ -1,0 +1,61 @@
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 2 workers.
+disagreement d = 0.0081, LLR length 14976
+R1_CPU               true 
+R3only               true 
+R5_serial            true 
+R5_bg                false One or more futures resulted in an error. <- Use of nrPUSCHDecode with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker. <- Use of nrPUSCHDecode with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker.
+R5c_bg               false One or more futures resulted in an error. <- Use of nrPUSCHDecode with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker. <- Use of nrPUSCHDecode with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker.
+R5_proc2             true 
+R5c_proc2            true 
+R5_procR1            true 
+R5c_procR1           true 
+dec2_serial          true 
+dec2_bg              false One or more futures resulted in an error. <- Use of TransportChannelDecoder.stepImpl with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker. <- Use of TransportChannelDecoder.stepImpl with these arguments is not supported on a thread-based worker. <- Use of MEX functions is not supported on a thread-based worker.
+dec2_proc            true 
+CRC_async_procdec    true 
+R3only               CRC err=0, bits correct=1
+R5_serial            CRC err=0, bits correct=1
+R5_proc2             CRC err=0, bits correct=1
+R5c_proc2            CRC err=0, bits correct=1
+R5_procR1            CRC err=0, bits correct=1
+R5c_procR1           CRC err=0, bits correct=1
+dec2_serial          CRC err=0, bits correct=1
+dec2_proc            CRC err=0, bits correct=1
+CRC_async_procdec    CRC err=0, bits correct=1
+First-run order: R5_procR1, R5c_procR1, R1_CPU, R5c_proc2, R5_proc2, dec2_proc, R5_serial, dec2_serial, R3only, CRC_async_procdec
+            item              mean     median      std       p95       min       max       ran 
+    _____________________    ______    ______    _______    ______    ______    ______    _____
+
+    {'R1_CPU'           }    12.985    13.008    0.77315    14.281    11.729    15.432    true 
+    {'R3only'           }    25.634    25.125     1.6733    29.723    24.203    33.661    true 
+    {'R5_serial'        }    42.515    42.011     2.6898    46.186    38.259    56.853    true 
+    {'R5_bg'            }       NaN       NaN        NaN       NaN       NaN       NaN    false
+    {'R5c_bg'           }       NaN       NaN        NaN       NaN       NaN       NaN    false
+    {'R5_proc2'         }     80.82     79.46     9.8807    94.094    68.963    97.159    true 
+    {'R5c_proc2'        }    84.118    88.923     9.3239    95.909    69.933    100.49    true 
+    {'R5_procR1'        }     54.29    53.077     4.1299    62.158    48.912    66.759    true 
+    {'R5c_procR1'       }    52.147    51.074     2.7115    58.319     49.08    63.351    true 
+    {'dec2_serial'      }    16.257     16.06     1.1217    18.957     14.17    19.714    true 
+    {'dec2_bg'          }       NaN       NaN        NaN       NaN       NaN       NaN    false
+    {'dec2_proc'        }    43.472     42.86     2.4218     48.97    38.714    50.726    true 
+    {'CRC_async_procdec'}    73.568    72.038     3.2331    80.472    70.053    83.918    true 
+
+    median_R3_launch_return    median_R1_during    median_R3_wait_gather
+    _______________________    ________________    _____________________
+
+              NaN                    NaN                    NaN         
+
+           gpu: 'Quadro RTX 6000'
+        driver: '581.15'
+        matlab: '26.1.0.3251617 (R2026a) Update 2'
+       threads: 20
+     bgWorkers: 20
+         nReps: 100
+        warmup: 10
+      slotSeed: 42
+     orderSeed: 43
+         order: 'blocked'
+    blockOrder: 'R5_procR1,R5c_procR1,R1_CPU,R5c_proc2,R5_proc2,dec2_proc,R5_serial,dec2_serial,R3only,CRC_async_procdec'
+          date: '18-Dec-2026 14:26:07'
+

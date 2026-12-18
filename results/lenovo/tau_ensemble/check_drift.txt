@@ -1,0 +1,2 @@
+part "drift": 128 rows; largest difference of crossings, gains, BLER, rollback, harmful rollback, false trust: 1.8e-15
+intervals with other random draws: 156 compared, 0 differ by more than 0.1 dB, largest 0.074 dB (I4a LMMSE tau0.01 mine [-0.36, 0.01], file [-0.43, 0.01])

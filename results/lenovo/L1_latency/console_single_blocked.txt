@@ -1,0 +1,66 @@
+disagreement d = 0.0081, LLR length 14976
+R1_CPU               true 
+R1_GPU               true 
+R3_GPU               true 
+R3_CPU               true 
+det_R5               true 
+det_R5c              true 
+LDPC_CPU             true 
+LDPC_GPU             true 
+R3only               true 
+R5_serial            true 
+R5c_serial           true 
+R5_async             true 
+R5c_async            true 
+dec2_serial          true 
+CRC_serial           true 
+CRC_async_serialdec  true 
+LDPC_CPU             CRC err=0, bits correct=1
+LDPC_GPU             CRC err=0, bits correct=1
+R3only               CRC err=0, bits correct=1
+R5_serial            CRC err=0, bits correct=1
+R5c_serial           CRC err=0, bits correct=1
+R5_async             CRC err=0, bits correct=1
+R5c_async            CRC err=0, bits correct=1
+dec2_serial          CRC err=0, bits correct=1
+CRC_serial           CRC err=0, bits correct=1
+CRC_async_serialdec  CRC err=0, bits correct=1
+First-run order: CRC_serial, R5_async, CRC_async_serialdec, det_R5c, R5c_async, LDPC_CPU, dec2_serial, R1_CPU, det_R5, R3_CPU, R5c_serial, R3only, R3_GPU, LDPC_GPU, R1_GPU, R5_serial
+             item                mean      median       std         p95       min       max       ran 
+    _______________________    ________    _______    ________    _______    ______    ______    _____
+
+    {'R1_CPU'             }       13.66     13.632     0.60084     14.573    11.355    15.825    true 
+    {'R1_GPU'             }      17.523     17.329     0.98542     18.871      16.4    25.136    true 
+    {'R3_GPU'             }      16.739     16.677     0.38287     17.485    16.118     18.03    true 
+    {'R3_CPU'             }      348.53     344.37      36.619     354.57     335.9     707.5    true 
+    {'det_R5'             }    0.048457    0.04375    0.014583    0.08655    0.0335     0.093    true 
+    {'det_R5c'            }     0.84948      0.843     0.04716    0.86245    0.8269    1.3056    true 
+    {'LDPC_CPU'           }      8.6254     8.5388     0.84501     10.095    7.4605    11.243    true 
+    {'LDPC_GPU'           }      14.505     14.179      1.3014     18.874    13.796    20.356    true 
+    {'R3only'             }      26.851     26.213      1.7598     29.992    24.555    31.981    true 
+    {'R5_serial'          }      43.589     43.675      2.1978     46.998    39.502    48.895    true 
+    {'R5c_serial'         }       52.74     44.204      47.715     82.511     39.73    502.96    true 
+    {'R5_async'           }      41.918     41.901       3.003     46.723    35.633    51.244    true 
+    {'R5c_async'          }       42.41     42.099      9.6326     45.781    35.996     133.7    true 
+    {'dec2_serial'        }      17.834     17.475      2.0596     21.068    15.086     28.62    true 
+    {'CRC_serial'         }      58.983     57.378      7.0156     67.193    53.279    109.84    true 
+    {'CRC_async_serialdec'}      51.119     50.581      2.9564     55.443    44.702     56.04    true 
+
+    median_R3_launch_return    median_R1_during    median_R3_wait_gather
+    _______________________    ________________    _____________________
+
+             14.84                  14.129                3.6795        
+
+           gpu: 'Quadro RTX 6000'
+        driver: '581.15'
+        matlab: '26.1.0.3251617 (R2026a) Update 2'
+       threads: 20
+     bgWorkers: 20
+         nReps: 100
+        warmup: 10
+      slotSeed: 42
+     orderSeed: 43
+         order: 'blocked'
+    blockOrder: 'CRC_serial,R5_async,CRC_async_serialdec,det_R5c,R5c_async,LDPC_CPU,dec2_serial,R1_CPU,det_R5,R3_CPU,R5c_serial,R3only,R3_GPU,LDPC_GPU,R1_GPU,R5_serial'
+          date: '18-Dec-2026 14:21:02'
+

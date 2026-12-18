@@ -1,0 +1,3 @@
+files 730 (expected 730), rows 146000 (expected 146000), distinct seeds 146000, bad 0
+largest difference to the MATLAB summary: BLER 0, rollback 0, harmful 0, false trust 0, G2 tests 0
+crossings written: 8 scenarios, 20 rules

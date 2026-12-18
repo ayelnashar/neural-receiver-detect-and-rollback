@@ -1,0 +1,6 @@
+campaign_run.m SHA-256 06e05061be39471f88541d35eeb9ba2324a3bb844b931d505a6e29a82386a429
+170 units, 0 already done
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 18 workers.
+finished 170 units in 512.9 s
+I2A ORIGINAL COMPLETE: 34000 slots

@@ -1,0 +1,6 @@
+part "": 352 rows; largest difference of crossings, gains, BLER, rollback, harmful rollback, false trust: 3.6e-15
+intervals with other random draws: 972 compared, 8 differ by more than 0.1 dB, largest 0.215 dB (C6 LMMSE tau0.01 mine [15.50, 17.05], file [15.72, 17.07])
+part "drift": 128 rows; largest difference of crossings, gains, BLER, rollback, harmful rollback, false trust: 1.8e-15
+intervals with other random draws: 156 compared, 0 differ by more than 0.1 dB, largest 0.074 dB (I4a LMMSE tau0.01 mine [-0.36, 0.01], file [-0.43, 0.01])
+part "I2a_original": 16 rows; largest difference of crossings, gains, BLER, rollback, harmful rollback, false trust: 0
+intervals with other random draws: 24 compared, 0 differ by more than 0.1 dB, largest 0.029 dB (I2a, original pre-registered definition LS tau0.10 mine [-1.46, -0.66], file [-1.48, -0.66])
