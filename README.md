@@ -1,6 +1,6 @@
 # Neural receiver detect-and-rollback: simulation record
 
-For the paper "When Does a 6G Neural Receiver Help? A Calibration-Drift Benchmark and Detect-and-Rollback Safety Framework" by Ayman Elnashar.
+For the paper "When Does a Neural Receiver Help? Calibration-Drift Benchmarking and Fallback Rules for 5G/6G NR Uplink" by Ayman Elnashar.
 
 Code, checks and summary results of the neural-receiver campaign run on the Lenovo PC in December 2026. Start with `reports/lenovo_report.md`.
 
