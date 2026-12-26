@@ -14,6 +14,7 @@ Code, checks and summary results of the neural-receiver campaign run on the Leno
 | `results/lenovo/drift/campaign/` | Summaries of I1a to I4b (v4) |
 | `results/lenovo/I2a_original/campaign/` | Summaries of the original I2a (v3) |
 | `results/lenovo/pcw/` | `summary_pcw.csv` (v5) |
+| `results/lenovo/detectors/` | `detector_accuracy.csv`: rollback split and accuracy of R5 and R5c in all scenarios, computed from the summaries with `code/campaign/detector_accuracy.py` |
 | `results/lenovo/tau_ensemble/` | `summary_tau.csv`, `summary_ensemble.csv` (offline) |
 | `results/lenovo/L1_latency/` | Latency: raw repetitions and statistics |
 | `results/lenovo/drift_v3_superseded/` | First v3 scan of Option B, kept for disclosure |
